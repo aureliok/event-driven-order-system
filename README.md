@@ -1,6 +1,8 @@
-# Order Processing System
+# event-driven-order-system
 
-A polyglot event-driven microservices system built with Kafka, demonstrating how independent services written in different languages can communicate exclusively through a message broker.
+> ⚠️ This project was built for **study purposes** to explore event-driven architecture, Apache Kafka, and polyglot microservices. It is not intended for production use.
+
+A polyglot event-driven microservices system built with Kafka, demonstrating how independent services written in different languages can communicate exclusively through a message broker. Each service is intentionally simple — the focus is on the messaging patterns, not the business logic.
 
 ## Architecture
 
@@ -98,7 +100,7 @@ docker compose up --build
 ```
 
 This will start:
-- Kafka broker
+- Kafka broker (KRaft mode — no Zookeeper)
 - Kafka topic initialization (creates all topics automatically)
 - Order Service on port 3000
 - Payment Service
